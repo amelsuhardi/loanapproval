@@ -1,0 +1,2 @@
+# loanapproval
+loan approval algorithm
